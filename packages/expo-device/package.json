@@ -31,7 +31,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "ua-parser-js": "^0.7.33"
+    "ua-parser-js": "^0.7.42"
   },
   "devDependencies": {
     "@types/ua-parser-js": "^0.7.39",
